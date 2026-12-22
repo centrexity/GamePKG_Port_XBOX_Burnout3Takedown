@@ -1,4 +1,14 @@
-# XBOX — Burnout3Takedown
+# XBOX - Burnout 3: Takedown
+
+**Catalog source — see the port details for current compatibility and requirements.**
+
+[GamePKG host](https://github.com/centrexity/GamePKG) · [All ports](https://github.com/centrexity/GamePKG_Ports) · [Package source](takedawn/)
+
+| Platform | Package ID |
+| --- | --- |
+| XBOX | `com.gamepkg.takedawn` |
+
+## Port overview
 
 GamePKG port maintained by Centrexity. Package recipe: [takedawn/](takedawn/).
 Package ID: `com.gamepkg.takedawn`. Credits, upstream attribution and licenses remain
